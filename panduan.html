@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pompong dan Estimasi Biaya | Indera Sakti</title>
+  <meta name="description" content="Cara menyeberang ke Pulau Penyengat: sistem antrean pompong kuota 15 orang tanpa jadwal tetap, boat putih pelajar, tarif charter, peta, dan kalkulator biaya.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="lewati" href="#konten">Lewati ke konten utama</a>
+
+  <header class="kepala">
+    <div class="wadah baris-nav">
+      <a href="index.html" class="merek" aria-label="Indera Sakti, ke beranda">
+        <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true"><polygon points="16,2 30,16 16,30 2,16" stroke="#E5A93C" stroke-width="2.2"/><polygon points="16,8 24,16 16,24 8,16" stroke="#FFFFFF" stroke-width="1.5"/></svg>
+        <span>INDERA SAKTI</span>
+      </a>
+      <button type="button" id="tombol-menu" class="tombol-menu" aria-expanded="false" aria-controls="menu-nav" aria-label="Buka menu navigasi">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div id="menu-nav" class="panel-nav">
+        <nav class="menu" aria-label="Navigasi utama">
+          <a href="index.html">BERANDA</a>
+          <a href="destinasi.html">DESTINASI</a>
+          <a href="sejarah.html">SEJARAH</a>
+          <a href="panduan.html" aria-current="page">PANDUAN</a>
+        </nav>
+        <form id="form-cari" class="cari" action="destinasi.html" method="get" role="search">
+          <label for="input-cari" class="sr-only">Cari situs atau kuliner</label>
+          <input type="search" id="input-cari" name="cari" placeholder="Cari situs atau kuliner" autocomplete="off">
+          <button type="submit" aria-label="Cari"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten">
+    <div class="kanvas-hero">
+      <img class="gambar-hero" src="assets/images/masjid-raya.jpeg" alt="" width="1024" height="576" fetchpriority="high">
+      <section class="banner">
+        <div class="wadah">
+          <h1 class="judul-halaman">Pompong dan estimasi biaya</h1>
+          <p>Antrean kuota 15 orang tanpa jadwal tetap, boat putih pelajar, tarif charter, dan kalkulator yang hanya memakai tarif hasil wawancara.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="seksi seksi-terang seksi-rapat">
+      <div class="wadah">
+        <div class="kotak catatan blok">
+          <h2 class="judul-kotak">Ketentuan operasional pompong (tanpa jadwal tetap)</h2>
+          <p>Berdasarkan wawancara dengan pengemudi pompong (2 sesi), <strong>tidak ada jadwal keberangkatan jam pasti</strong> bagi penumpang umum. Kapal berangkat setelah kuota maksimal <strong>15 orang</strong> terpenuhi, dengan waktu tunggu fleksibel umumnya <strong>30 menit sampai 1 jam</strong> (waktu aktual dapat berubah). Nama dermaga rinci, jam tutup operasional, dan durasi pelayaran masih <em>perlu konfirmasi lapangan</em>.</p>
+        </div>
+
+        <div class="grid-2 blok">
+          <article class="kotak">
+            <h2 class="judul-kotak">Tahapan menuju Pulau Penyengat</h2>
+            <ol class="daftar">
+              <li>Menuju dermaga keberangkatan rute <strong>Tanjungpinang&ndash;Pulau Penyengat</strong>. Menurut pengemudi, Senin sampai Rabu pagi rute menuju Penyengat cenderung sepi, sedangkan Jumat sampai Minggu dan tanggal muda ramai wisatawan.</li>
+              <li>Memilih moda: antre <strong>pompong reguler (kuota 15 orang)</strong>, ikut <strong>boat putih khusus pelajar (Rp5.000 per orang)</strong> sesuai jadwal sekolah, atau menyewa <strong>charter 1 kapal</strong> (Rp140.000 sekali jalan, Rp270.000 pulang-pergi).</li>
+              <li>Mengunjungi 12 situs bersejarah di Pulau Penyengat dan mampir ke <strong>Kue Deram-Deram (Kak Tina)</strong> serta <strong>Air Dohot (Kak Siti Zulaiha)</strong>.</li>
+            </ol>
+          </article>
+          <article class="kotak">
+            <h2 class="judul-kotak">Tata tertib dan etika kawasan</h2>
+            <ul class="daftar">
+              <li>Berpakaian sopan dan menutup aurat saat memasuki Masjid Raya Sultan Riau dan kompleks makam kerajaan.</li>
+              <li>Melepas alas kaki sebelum masuk ke ruang utama masjid dan bagian dalam Balai Adat Melayu.</li>
+              <li>Menjaga ketenangan saat ibadah serta tidak menyentuh atau merusak dinding bangunan cagar budaya.</li>
+              <li>Menjaga kebersihan lingkungan wisata dan area kuliner tradisional.</li>
+            </ul>
+          </article>
+        </div>
+
+        <h2 id="tarif" class="judul-sub">Tarif dan operasional transportasi laut</h2>
+        <div class="wadah-tabel" role="region" aria-labelledby="tarif" tabindex="0">
+          <table class="tabel">
+            <caption class="sr-only">Tarif dan keterangan operasional layanan penyeberangan Tanjungpinang ke Pulau Penyengat</caption>
+            <thead>
+              <tr><th scope="col">Kategori</th><th scope="col">Moda atau layanan</th><th scope="col">Tarif (wawancara)</th><th scope="col">Keterangan operasional dan sumber data</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" rowspan="4" class="sel-grup">Transportasi laut</th>
+                <td>Perahu pompong reguler</td>
+                <td>Belum tercatat di wawancara (ikuti tarif dermaga)</td>
+                <td>Tidak ada jadwal baku; sistem antrean kuota maksimal 15 orang. Waktu tunggu fleksibel, umumnya 30 menit sampai 1 jam <em>(keterangan pengemudi pompong)</em>.</td>
+              </tr>
+              <tr>
+                <td>Boat putih khusus pelajar</td>
+                <td>Rp5.000 per orang</td>
+                <td>Satu-satunya layanan berjadwal tetap tanpa menunggu kuota 15 orang; penumpang umum boleh ikut (jam mengikuti jadwal sekolah setempat).</td>
+              </tr>
+              <tr>
+                <td>Charter satu kapal (sekali jalan)</td>
+                <td>Rp140.000 per kapal</td>
+                <td>Sewa satu kapal untuk berangkat langsung bila penumpang kurang dari 15 orang.</td>
+              </tr>
+              <tr>
+                <td>Charter satu kapal (pulang-pergi)</td>
+                <td>Rp270.000 per kapal</td>
+                <td>Layanan antar-jemput penuh untuk rombongan atau wisatawan (maksimal 15 orang per kapal).</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td><strong>Shift dan pola keramaian</strong></td>
+                <td colspan="3"><em>Sumber wawancara pengemudi pompong (2 sesi, Desember 2026):</em> pengemudi terbagi dalam <strong>Shift A dan Shift B</strong> (30&ndash;35 pengemudi per grup), bertugas selang sehari dengan cabut undi antrean pukul <strong>06.00 pagi</strong>. Frekuensi satu kapal: rata-rata <strong>2 kali PP per hari</strong> pada hari biasa dan hingga <strong>3 kali PP per hari</strong> pada akhir pekan ramai (Jumat sampai Minggu dan tanggal muda, termasuk wisatawan Malaysia dan Singapura). Kondisi aktual dapat berubah sewaktu-waktu.</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+        <p class="sumber-baris">Sumber: wawancara lapangan tim UMRAH. Pembaruan: Desember 2026. <a href="sejarah.html#sumber-informasi">Lihat rincian sumber dan batasan data</a>.</p>
+      </div>
+    </section>
+
+    <section id="kalkulator" class="seksi seksi-gelap" aria-labelledby="judul-kalkulator">
+      <div class="wadah">
+        <div class="kepala-seksi">
+          <h2 id="judul-kalkulator" class="judul-seksi">Estimasi biaya kunjungan</h2>
+          <p class="keterangan-seksi">Hanya memakai tarif hasil wawancara. Pompong reguler tidak dihitung karena tarif per orangnya belum tercatat.</p>
+        </div>
+        <div class="grid-hitung">
+          <div class="tumpuk">
+            <div class="panel-garis" aria-live="polite">
+              <h3>Ringkasan estimasi</h3>
+              <p class="baris-biaya"><span>Penyeberangan</span> <strong id="biaya-paket">Rp 10.000</strong></p>
+              <p class="baris-biaya"><span>Oleh-oleh UMKM</span> <strong id="biaya-tambahan">Rp 0</strong></p>
+              <p class="baris-biaya total"><span>Total estimasi</span> <strong id="total-biaya">Rp 10.000</strong></p>
+              <span id="info-hitung" class="catatan-hitung">Untuk 2 peserta dengan Boat Putih Pelajar (Rp 5.000 per orang).</span>
+            </div>
+            <div class="panel-garis">
+              <h3>Peta wilayah Pulau Penyengat</h3>
+              <iframe title="Peta OpenStreetMap wilayah Pulau Penyengat" width="520" height="240" src="https://www.openstreetmap.org/export/embed.html?bbox=104.4050%2C0.9220%2C104.4420%2C0.9380&amp;layer=mapnik&amp;marker=0.9295%2C104.4215" loading="lazy"></iframe>
+              <a class="tautan-peta luar" href="https://www.openstreetmap.org/?mlat=0.9295&amp;mlon=104.4215#map=15/0.9295/104.4215" target="_blank" rel="noopener noreferrer">Buka peta di OpenStreetMap<span class="sr-only"> (tab baru)</span></a>
+            </div>
+          </div>
+
+          <form id="form-kunjungan" class="form-kunjungan" novalidate>
+            <h3>Formulir rencana kunjungan</h3>
+            <p class="petunjuk-form">Kolom bertanda * wajib diisi. Data tidak dikirim ke server.</p>
+
+            <label for="nama">Nama lengkap *</label>
+            <input type="text" id="nama" name="nama" placeholder="Nama lengkap Anda" autocomplete="name" aria-describedby="err-nama">
+            <span id="err-nama" class="galat" aria-live="polite"></span>
+
+            <label for="email">Alamat email *</label>
+            <input type="email" id="email" name="email" placeholder="email@example.com" autocomplete="email" aria-describedby="err-email">
+            <span id="err-email" class="galat" aria-live="polite"></span>
+
+            <label for="jumlah">Jumlah peserta (1 sampai 50 orang) *</label>
+            <input type="number" id="jumlah" name="jumlah" value="2" min="1" max="50" inputmode="numeric" aria-describedby="err-jumlah">
+            <span id="err-jumlah" class="galat" aria-live="polite"></span>
+
+            <label for="paket">Moda penyeberangan terverifikasi *</label>
+            <select id="paket" name="paket">
+              <option value="boat-putih" data-harga="5000" data-satuan="orang">Boat putih pelajar: Rp 5.000 per orang</option>
+              <option value="charter-sekali" data-harga="140000" data-satuan="kapal">Charter 1 kapal sekali jalan (maks. 15 orang): Rp 140.000</option>
+              <option value="charter-pp" data-harga="270000" data-satuan="kapal">Charter 1 kapal pulang-pergi (maks. 15 orang): Rp 270.000</option>
+            </select>
+
+            <fieldset>
+              <legend>Kategori rombongan *</legend>
+              <div class="pilihan baris">
+                <label><input type="radio" name="rombongan" value="Wisatawan umum" checked> Umum</label>
+                <label><input type="radio" name="rombongan" value="Pelajar atau mahasiswa"> Pelajar</label>
+                <label><input type="radio" name="rombongan" value="Keluarga"> Keluarga</label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Tambahan produk UMKM (harga hasil wawancara)</legend>
+              <div class="pilihan">
+                <label><input type="checkbox" class="opsi-ekstra" value="Air Dohot cup atau botol" data-harga="15000" data-per="orang"> Air Dohot siap minum cup atau botol (+Rp 15.000 per orang)</label>
+                <label><input type="checkbox" class="opsi-ekstra" value="Air Dohot pouch 500 ml" data-harga="20000" data-per="tetap"> Air Dohot siap minum pouch 500 ml (+Rp 20.000)</label>
+                <label><input type="checkbox" class="opsi-ekstra" value="Air Dohot kering sachet" data-harga="15000" data-per="tetap"> Air Dohot kering seduh sachet (+Rp 15.000)</label>
+                <label><input type="checkbox" class="opsi-ekstra" value="Air Dohot kering botol" data-harga="35000" data-per="tetap"> Air Dohot kering seduh botol (+Rp 35.000)</label>
+                <label><input type="checkbox" class="opsi-ekstra" value="Serundeng Kelapa Kak Tina" data-harga="20000" data-per="tetap"> Serundeng Kelapa Kak Tina (+Rp 20.000)</label>
+                <label><input type="checkbox" class="opsi-ekstra" value="Sambal Lumat Kak Tina" data-harga="10000" data-per="tetap"> Sambal Lumat Kak Tina (+Rp 10.000)</label>
+              </div>
+            </fieldset>
+
+            <label for="catatan">Catatan kunjungan (opsional)</label>
+            <textarea id="catatan" name="catatan" rows="3" placeholder="Rencana tanggal atau catatan rombongan"></textarea>
+
+            <button type="submit" class="tombol tombol-emas penuh">Validasi rencana kunjungan</button>
+            <div id="hasil-form" class="hasil-form sembunyi" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="kaki">
+    <div class="wadah kaki-grid">
+      <div>
+        <a href="index.html" class="merek" aria-label="Indera Sakti, ke beranda">
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true"><polygon points="16,2 30,16 16,30 2,16" stroke="#E5A93C" stroke-width="2.2"/><polygon points="16,8 24,16 16,24 8,16" stroke="#FFFFFF" stroke-width="1.5"/></svg>
+          <span>INDERA SAKTI</span>
+        </a>
+        <p>Portal informasi wisata sejarah, cagar budaya, dan kuliner tradisional Pulau Penyengat, disusun dari wawancara dan observasi lapangan.</p>
+      </div>
+      <nav aria-label="Halaman portal">
+        <h2>Halaman</h2>
+        <ul>
+          <li><a href="index.html">Beranda dan Gurindam Dua Belas</a></li>
+          <li><a href="destinasi.html">Situs dan kuliner</a></li>
+          <li><a href="sejarah.html">Sejarah dan sumber data</a></li>
+          <li><a href="panduan.html">Pompong dan kalkulator biaya</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Tautan rujukan resmi">
+        <h2>Rujukan resmi</h2>
+        <ul>
+          <li><a href="https://kepriprov.go.id" target="_blank" rel="noopener noreferrer" class="luar">Pemprov Kepulauan Riau<span class="sr-only"> (buka di tab baru)</span></a></li>
+          <li><a href="https://tanjungpinangkota.go.id" target="_blank" rel="noopener noreferrer" class="luar">Pemko Tanjungpinang<span class="sr-only"> (buka di tab baru)</span></a></li>
+          <li><a href="https://umrah.ac.id" target="_blank" rel="noopener noreferrer" class="luar">Universitas Maritim Raja Ali Haji<span class="sr-only"> (buka di tab baru)</span></a></li>
+          <li><a href="sejarah.html#sumber-informasi">Sumber dan pembaruan data</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wadah kaki-bawah">
+      <p>&copy; 2026 Indera Sakti. Proyek akademik PjBL Perancangan Web (INF11115), Teknik Informatika UMRAH.</p>
+      <p>Data diperbarui: Desember 2026</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Situs Sejarah dan Kuliner Pulau Penyengat | Indera Sakti</title>
+  <meta name="description" content="Katalog 12 situs bersejarah dan 2 usaha kuliner warisan raja di Pulau Penyengat, lengkap dengan filter kategori dan status data lapangan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="lewati" href="#konten">Lewati ke konten utama</a>
+
+  <header class="kepala">
+    <div class="wadah baris-nav">
+      <a href="index.html" class="merek" aria-label="Indera Sakti, ke beranda">
+        <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true"><polygon points="16,2 30,16 16,30 2,16" stroke="#E5A93C" stroke-width="2.2"/><polygon points="16,8 24,16 16,24 8,16" stroke="#FFFFFF" stroke-width="1.5"/></svg>
+        <span>INDERA SAKTI</span>
+      </a>
+      <button type="button" id="tombol-menu" class="tombol-menu" aria-expanded="false" aria-controls="menu-nav" aria-label="Buka menu navigasi">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div id="menu-nav" class="panel-nav">
+        <nav class="menu" aria-label="Navigasi utama">
+          <a href="index.html">BERANDA</a>
+          <a href="destinasi.html" aria-current="page">DESTINASI</a>
+          <a href="sejarah.html">SEJARAH</a>
+          <a href="panduan.html">PANDUAN</a>
+        </nav>
+        <form id="form-cari" class="cari" action="destinasi.html" method="get" role="search">
+          <label for="input-cari" class="sr-only">Cari situs atau kuliner</label>
+          <input type="search" id="input-cari" name="cari" placeholder="Cari situs atau kuliner" autocomplete="off">
+          <button type="submit" aria-label="Cari"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten">
+    <div class="kanvas-hero">
+      <img class="gambar-hero" src="assets/images/masjid-raya.jpeg" alt="" width="1024" height="576" fetchpriority="high">
+      <section class="banner">
+        <div class="wadah">
+          <h1 class="judul-halaman">12 situs sejarah dan 2 usaha kuliner</h1>
+          <p>Saring katalog berdasarkan kategori, atau buka Lihat detail pada kartu untuk membaca deskripsi dan status data lapangan.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="seksi seksi-terang seksi-rapat" aria-labelledby="judul-katalog">
+      <div class="wadah">
+        <h2 id="judul-katalog" class="sr-only">Katalog situs dan kuliner</h2>
+
+        <div class="filter" role="group" aria-label="Saring berdasarkan kategori">
+          <button type="button" data-kategori="semua" aria-pressed="true">Semua (14)</button>
+          <button type="button" data-kategori="religi" aria-pressed="false">Situs Religi (1)</button>
+          <button type="button" data-kategori="bangunan-adat" aria-pressed="false">Bangunan dan Adat (6)</button>
+          <button type="button" data-kategori="makam" aria-pressed="false">Makam Kerajaan (5)</button>
+          <button type="button" data-kategori="kuliner" aria-pressed="false">Kuliner dan Minuman (2)</button>
+        </div>
+        <p id="status-filter" class="status-filter" aria-live="polite">Menampilkan 14 dari 14 entri.</p>
+
+        <div id="kosong-filter" class="kosong sembunyi" role="status">
+          <p id="pesan-kosong">Tidak ada entri yang cocok.</p>
+          <button type="button" id="reset-filter" class="tombol tombol-garis-gelap">Tampilkan semua 14 entri</button>
+        </div>
+
+        <div class="grid-katalog">
+          <article class="kartu kartu-item" data-kategori="religi">
+            <div class="media-kartu"><span class="no-kartu">01</span><img src="assets/images/masjid-raya.jpeg" alt="Masjid Raya Sultan Riau" width="640" height="480" loading="lazy"></div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Situs Religi</span>
+              <h3>Masjid Raya Sultan Riau</h3>
+              <p>Dibangun kembali tahun 1832 pada masa YDM VII Raja Abdurrahman dengan perekat putih telur; memiliki 13 kubah dan 4 menara.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs" data-judul="Masjid Raya Sultan Riau" data-kat="Situs Religi"
+                data-i1="1832 M (masa YDM VII Raja Abdurrahman)"
+                data-i2="Jam kunjungan wisata resmi dan rincian fasilitas perlu konfirmasi pengelola setempat."
+                data-i3="Konstruksi campuran putih telur, kapur, dan pasir; 13 kubah dan 4 menara."
+                data-img="assets/images/masjid-raya.jpeg"
+                data-desc="Masjid ikonik Kesultanan Riau-Lingga berwarna kuning diraja dan hijau Melayu di Pulau Penyengat.">Lihat detail<span class="sr-only">: Masjid Raya Sultan Riau</span></button>
+            </div>
+          </article>
+
+          <article class="kartu kartu-item" data-kategori="bangunan-adat">
+            <div class="media-kartu"><span class="no-kartu">02</span><img src="assets/images/gedung-tabib.jpeg" alt="Gedung Tabib Kerajaan" width="640" height="480" loading="lazy"></div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Bangunan dan Adat</span>
+              <h3>Gedung Tabib Kerajaan</h3>
+              <p>Bangunan bersejarah abad ke-19 yang difungsikan sebagai tempat praktik tabib resmi Kesultanan Riau-Lingga.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs" data-judul="Gedung Tabib Kerajaan" data-kat="Bangunan dan Adat"
+                data-i1="Abad ke-19 (Kesultanan Riau-Lingga)"
+                data-i2="Akses rinci, fasilitas, dan jam kunjungan resmi perlu konfirmasi pengelola setempat."
+                data-i3="Rincian arsitektur perlu konfirmasi pengelola setempat."
+                data-img="assets/images/gedung-tabib.jpeg"
+                data-desc="Salah satu cagar budaya Pulau Penyengat yang merekam peran tabib kerajaan pada masa Kesultanan Riau-Lingga.">Lihat detail<span class="sr-only">: Gedung Tabib Kerajaan</span></button>
+            </div>
+          </article>
+
+          <article class="kartu kartu-item" data-kategori="bangunan-adat">
+            <div class="media-kartu"><span class="no-kartu">03</span><img src="assets/images/tengku-bilik.jpeg" alt="Gedung Tengku Bilik" width="640" height="480" loading="lazy"></div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Bangunan dan Adat</span>
+              <h3>Gedung Tengku Bilik</h3>
+              <p>Kediaman bangsawan putri YDM IX Raja Abdullah yang memadukan arsitektur tradisional Melayu dan gaya Eropa abad ke-19.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs" data-judul="Gedung Tengku Bilik" data-kat="Bangunan dan Adat"
+                data-i1="Abad ke-19 (masa YDM IX Raja Abdullah)"
+                data-i2="Akses rinci, fasilitas, dan jam kunjungan resmi perlu konfirmasi pengelola setempat."
+                data-i3="Perpaduan arsitektur tradisional Melayu dan pengaruh gaya Eropa."
+                data-img="assets/images/tengku-bilik.jpeg"
+                data-desc="Peninggalan kediaman Tengku Bilik yang memperlihatkan perpaduan unsur lokal Melayu dengan arsitektur Eropa.">Lihat detail<span class="sr-only">: Gedung Tengku Bilik</span></button>
+            </div>
+          </article>
+
+          <article class="kartu kartu-item" data-kategori="bangunan-adat">
+            <div class="media-kartu"><span class="no-kartu">04</span><img src="assets/images/balai-adat.jpeg" alt="Balai Adat Melayu" width="640" height="480" loading="lazy"></div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Bangunan dan Adat</span>
+              <h3>Balai Adat Melayu</h3>
+              <p>Rumah panggung kayu tradisional Melayu dengan ukiran selembayung untuk musyawarah adat dan perjamuan tamu kerajaan.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs" data-judul="Balai Adat Melayu" data-kat="Bangunan dan Adat"
+                data-i1="Arsitektur tradisional Kesultanan Melayu"
+                data-i2="Akses rinci, fasilitas, dan jam kunjungan resmi perlu konfirmasi pengelola setempat."
+                data-i3="Rumah panggung kayu tradisional Melayu berukir selembayung."
+                data-img="assets/images/balai-adat.jpeg"
+                data-desc="Representasi rumah adat tradisional Melayu di Pulau Penyengat untuk musyawarah dan perjamuan tamu.">Lihat detail<span class="sr-only">: Balai Adat Melayu</span></button>
+            </div>
+          </article>
+
+          <article class="kartu kartu-item" data-kategori="bangunan-adat">
+            <div class="media-kartu"><span class="no-kartu">05</span><img src="assets/images/gedungmesiu.jpg" alt="Gedung Mesiu" width="640" height="480" loading="lazy"></div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Bangunan dan Adat</span>
+              <h3>Gedung Mesiu</h3>
+              <p>Bangunan cagar budaya Kesultanan Riau-Lingga di Pulau Penyengat yang difungsikan sebagai gudang penyimpanan mesiu dan amunisi pertahanan kerajaan.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs" data-judul="Gedung Mesiu" data-kat="Bangunan dan Adat"
+                data-i1="Masa Kesultanan Riau-Lingga (tahun pembangunan rinci perlu konfirmasi pengelola setempat)."
+                data-i2="Akses rinci, fasilitas, dan jam kunjungan resmi perlu konfirmasi pengelola setempat."
+                data-i3="Bangunan tembok kuning diraja dengan pilar putih berkepala hijau, atap berkubah berventilasi puncak, serta pintu melengkung dan jendela berteralis."
+                data-img="assets/images/gedungmesiu.jpg"
+                data-desc="Gedung Mesiu adalah salah satu bangunan bersejarah Kesultanan Riau-Lingga di Pulau Penyengat yang dahulu berfungsi sebagai tempat penyimpanan mesiu dan perlengkapan pertahanan.">Lihat detail<span class="sr-only">: Gedung Mesiu</span></button>
+            </div>
+          </article>
+
+          <article class="kartu kartu-item" data-kategori="bangunan-adat">
+            <div class="media-kartu"><span class="no-kartu">06</span><img src="assets/images/istanakantor.jpg" alt="Istana Kantor" width="640" height="480" loading="lazy"></div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Bangunan dan Adat</span>
+              <h3>Istana Kantor</h3>
+              <p>Kediaman sekaligus pusat administrasi pemerintahan Yang Dipertuan Muda Riau di Pulau Penyengat pada masa Kesultanan Riau-Lingga abad ke-19.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs" data-judul="Istana Kantor" data-kat="Bangunan dan Adat"
+                data-i1="Abad ke-19, masa Kesultanan Riau-Lingga (dikaitkan dengan YDM VIII Raja Ali Marhum Kantor; tahun rinci perlu konfirmasi pengelola setempat)."
+                data-i2="Akses rinci, fasilitas, dan jam kunjungan resmi perlu konfirmasi pengelola setempat."
+                data-i3="Bangunan bertingkat dua berwarna kuning diraja beraksen hijau, diapit dua menara bundar berjendela bulat, balkon tengah beratap limas, dan tembok pagar keliling."
+                data-img="assets/images/istanakantor.jpg"
+                data-desc="Istana Kantor di Pulau Penyengat berfungsi sebagai kediaman resmi sekaligus kantor pemerintahan Yang Dipertuan Muda Riau pada masa Kesultanan Riau-Lingga.">Lihat detail<span class="sr-only">: Istana Kantor</span></button>
+            </div>
+          </article>
+
+          <article class="kartu kartu-item" data-kategori="bangunan-adat">
+            <div class="media-kartu"><span class="no-kartu">07</span><img src="assets/images/perigi-putri.jpg" alt="Perigi Putri" width="640" height="480" loading="lazy"></div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Bangunan dan Adat</span>
+              <h3>Perigi Putri</h3>
+              <p>Sumur tua peninggalan Kesultanan Riau-Lingga di Pulau Penyengat yang dikenal dalam tradisi setempat sebagai perigi pemandian para putri kerajaan.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs" data-judul="Perigi Putri" data-kat="Bangunan dan Adat"
+                data-i1="Masa Kesultanan Riau-Lingga (tahun pembuatan rinci perlu konfirmasi pengelola setempat)."
+                data-i2="Akses rinci, fasilitas, dan jam kunjungan resmi perlu konfirmasi pengelola setempat."
+                data-i3="Bangunan pelindung sumur berwarna kuning diraja dengan lis hijau, pintu gerbang melengkung berpilar, serta mahkota atas setengah lingkaran berornamen motif bulat."
+                data-img="assets/images/perigi-putri.jpg"
+                data-desc="Perigi Putri merupakan salah satu situs bersejarah di Pulau Penyengat berupa sumur tua yang dikaitkan dengan tradisi pemandian putri kerajaan pada masa Kesultanan Riau-Lingga.">Lihat detail<span class="sr-only">: Perigi Putri</span></button>
+            </div>
+          </article>
+
+          <article class="kartu kartu-item" data-kategori="makam">
+            <div class="media-kartu"><span class="no-kartu">08</span><img src="assets/images/makam-raja-haji.jpeg" alt="Makam Raja Haji Fisabilillah" width="640" height="480" loading="lazy"></div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Makam Kerajaan</span>
+              <h3>Makam Raja Haji Fisabilillah</h3>
+              <p>Peristirahatan Pahlawan Nasional YDM IV Raja Haji Fisabilillah yang gugur melawan Belanda di Teluk Ketapang pada 1784.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs" data-judul="Makam Raja Haji Fisabilillah" data-kat="Makam Kerajaan"
+                data-i1="Wafat 1784 M (Pahlawan Nasional RI)"
+                data-i2="Rincian jam ziarah resmi perlu konfirmasi pengelola setempat."
+                data-i3="Rincian arsitektur kompleks makam perlu konfirmasi pengelola setempat."
+                data-img="assets/images/makam-raja-haji.jpeg"
+                data-desc="Kompleks makam Yang Dipertuan Muda IV Raja Haji Fisabilillah yang gugur melawan VOC di Teluk Ketapang pada 1784.">Lihat detail<span class="sr-only">: Makam Raja Haji Fisabilillah</span></button>
+            </div>
+          </article>
+
+          <article class="kartu kartu-item" data-kategori="makam">
+            <div class="media-kartu"><span class="no-kartu">09</span><img src="assets/images/makam-raja-ali-haji.jpeg" alt="Makam Raja Ali Haji" width="640" height="480" loading="lazy"></div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Makam Kerajaan</span>
+              <h3>Makam Raja Ali Haji</h3>
+              <p>Peristirahatan pujangga besar Melayu dan Pahlawan Nasional (1808&ndash;1873) penggubah Gurindam Dua Belas.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs" data-judul="Makam Raja Ali Haji" data-kat="Makam Kerajaan"
+                data-i1="1808&ndash;1873 M (Pahlawan Nasional RI)"
+                data-i2="Rincian jam ziarah resmi perlu konfirmasi pengelola setempat."
+                data-i3="Rincian arsitektur kompleks makam perlu konfirmasi pengelola setempat."
+                data-img="assets/images/makam-raja-ali-haji.jpeg"
+                data-desc="Peristirahatan sastrawan dan sejarawan besar Melayu penggubah mahakarya Gurindam Dua Belas.">Lihat detail<span class="sr-only">: Makam Raja Ali Haji</span></button>
+            </div>
+          </article>
+
+          <article class="kartu kartu-item" data-kategori="makam">
+            <div class="media-kartu"><span class="no-kartu">10</span><img src="assets/images/makam-tengku-putri.jpeg" alt="Makam Engku Putri" width="640" height="480" loading="lazy"></div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Makam Kerajaan</span>
+              <h3>Makam Engku Putri</h3>
+              <p>Kompleks makam permaisuri Sultan Mahmud Syah III (Engku Putri Raja Hamidah) penerima Pulau Penyengat sebagai mas kawin (1803).</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs" data-judul="Makam Engku Putri" data-kat="Makam Kerajaan"
+                data-i1="Mas kawin 1803 M (Kesultanan Riau-Lingga)"
+                data-i2="Rincian jam ziarah resmi perlu konfirmasi pengelola setempat."
+                data-i3="Rincian arsitektur kompleks makam perlu konfirmasi pengelola setempat."
+                data-img="assets/images/makam-tengku-putri.jpeg"
+                data-desc="Kompleks makam Engku Putri Raja Hamidah, permaisuri Sultan Mahmud Syah III yang menerima Pulau Penyengat pada 1803.">Lihat detail<span class="sr-only">: Makam Engku Putri</span></button>
+            </div>
+          </article>
+
+          <article class="kartu kartu-item" data-kategori="makam">
+            <div class="media-kartu"><span class="no-kartu">11</span><img src="assets/images/makamrajadjakfar.jpg" alt="Makam Raja Djakfar" width="640" height="480" loading="lazy"></div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Makam Kerajaan</span>
+              <h3>Makam Raja Djakfar</h3>
+              <p>Kompleks makam Yang Dipertuan Muda Riau VI Raja Jakfar (memerintah 1806&ndash;1832), YDM Riau pertama yang berkedudukan di Pulau Penyengat.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs" data-judul="Makam Raja Djakfar" data-kat="Makam Kerajaan"
+                data-i1="Memerintah 1806&ndash;1832 M (Yang Dipertuan Muda Riau VI)"
+                data-i2="Kawasan Kota Rentang, Kelurahan Pulau Penyengat. Rincian jam ziarah resmi perlu konfirmasi pengelola setempat."
+                data-i3="Kompleks berpagar tembok putih-hijau dengan gerbang melengkung dan bangunan berkubah; turut memuat makam YDM VIII Raja Ali Marhum Kantor."
+                data-img="assets/images/makamrajadjakfar.jpg"
+                data-desc="Raja Djakfar (Raja Jakfar) memerintah di tengah persaingan Belanda (VOC) dan Inggris (EIC) di Selat Malaka serta dikenal mengembangkan pertambangan timah di Pulau Singkep. Beliau wafat di Daik Lingga dan dimakamkan di Pulau Penyengat pada 1832 M.">Lihat detail<span class="sr-only">: Makam Raja Djakfar</span></button>
+            </div>
+          </article>
+
+          <article class="kartu kartu-item" data-kategori="makam">
+            <div class="media-kartu"><span class="no-kartu">12</span><img src="assets/images/makamrajaabdurahman.jpg" alt="Makam Raja Abdul Rahman" width="640" height="480" loading="lazy"></div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Makam Kerajaan</span>
+              <h3>Makam Raja Abdul Rahman</h3>
+              <p>Peristirahatan Yang Dipertuan Muda Riau VII Raja Abdul Rahman (memerintah 1832&ndash;1844), pemrakarsa pembangunan kembali Masjid Raya Sultan Riau.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs" data-judul="Makam Raja Abdul Rahman" data-kat="Makam Kerajaan"
+                data-i1="Memerintah 1832&ndash;1844 M (Yang Dipertuan Muda Riau VII)"
+                data-i2="Benda Cagar Budaya Nasional di Pulau Penyengat. Rincian jam ziarah resmi perlu konfirmasi pengelola setempat."
+                data-i3="Kompleks berundak dengan tangga batu, dinding pagar kuning berhias kisi-kisi hijau, serta gerbang lengkung berpilar hijau dan nisan berbalut kain kuning."
+                data-img="assets/images/makamrajaabdurahman.jpg"
+                data-desc="Kompleks makam Yang Dipertuan Muda Riau VII Raja Abdul Rahman (memerintah 1832&ndash;1844) yang memprakarsai pembangunan kembali Masjid Raya Sultan Riau di Pulau Penyengat pada 1832 M.">Lihat detail<span class="sr-only">: Makam Raja Abdul Rahman</span></button>
+            </div>
+          </article>
+
+          <article class="kartu kartu-item" data-kategori="kuliner">
+            <div class="media-kartu"><span class="no-kartu">UMKM</span><img src="assets/images/kue-deram-deram.jpeg" alt="Kedai Deram-Deram Kak Tina" width="640" height="480" loading="lazy"></div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Kuliner dan Minuman</span>
+              <h3>Kue Deram-Deram (Kak Tina)</h3>
+              <p>Camilan warisan raja Melayu, usaha berjalan hampir 10 tahun. Harga terkonfirmasi: Serundeng Kelapa Rp20.000 dan Sambal Lumat Rp10.000.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="kuliner" data-judul="Kue Tradisional Deram-Deram (Kak Tina)" data-kat="Kuliner dan Minuman"
+                data-i1="Camilan khusus para raja Melayu; penamaan kata berulang khas kue Melayu (seperti kole-kole dan epok-epok)."
+                data-i2="Terjual setiap hari; ramai akhir pekan Jumat sampai Minggu (30 sampai 40 bungkus per hari). Jam buka pasti dan alamat rinci perlu konfirmasi."
+                data-i3="Serundeng Kelapa Rp20.000; Sambal Lumat (santan tanpa parutan kelapa) Rp10.000. Harga satuan bungkus Deram-Deram: konfirmasi langsung di kedai."
+                data-img="assets/images/kue-deram-deram.jpeg"
+                data-desc="Usaha kue tradisional yang dijalankan Kak Tina selama hampir 10 tahun dan menjadi oleh-oleh wisatawan akhir pekan di Pulau Penyengat (data wawancara lapangan).">Lihat detail<span class="sr-only">: Kue Deram-Deram</span></button>
+            </div>
+          </article>
+
+          <article class="kartu kartu-item" data-kategori="kuliner">
+            <div class="media-kartu"><span class="no-kartu">UMKM</span><img src="assets/images/air-dohot.jpeg" alt="Air Dohot Kak Siti Zulaiha" width="640" height="480" loading="lazy"></div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Kuliner dan Minuman</span>
+              <h3>Air Dohot (Kak Siti Zulaiha)</h3>
+              <p>Minuman jamuan tamu kerajaan dari 5 buah kering: kurma merah, lengkeng, kesemak, kurma madu, dan kismis (Rp15.000&ndash;Rp35.000).</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="kuliner" data-judul="Minuman Tradisional Air Dohot (Kak Siti Zulaiha)" data-kat="Kuliner dan Minuman"
+                data-i1="5 buah kering: kurma merah, lengkeng, kesemak, kurma madu, dan kismis (jamuan tamu kerajaan)."
+                data-i2="Kedai fisik di Pulau Penyengat (3 sampai 4 tahun terakhir) dan reseller di Tanjungpinang (Kedai Kopi Batu 10). Ramai akhir pekan (Tanjungpinang, Batam, Malaysia, Singapura). Jam buka pasti perlu konfirmasi."
+                data-i3="Siap minum: Cup Rp15.000, Botol Rp15.000, Pouch 500 ml Rp20.000. Kering seduh: Sachet Rp15.000, Botol Rp35.000."
+                data-img="assets/images/air-dohot.jpeg"
+                data-desc="Dikomersialkan sejak 2019 oleh Kak Siti Zulaiha melalui reseller dan kedai fisik di Pulau Penyengat (data wawancara lapangan).">Lihat detail<span class="sr-only">: Air Dohot</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div id="modal-detail" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-judul">
+      <div class="modal-kotak">
+        <button type="button" id="tutup-modal" class="tombol-tutup" aria-label="Tutup detail">&times;</button>
+        <img id="modal-img" src="assets/images/masjid-raya.jpeg" alt="" width="600" height="338">
+        <div class="modal-isi">
+          <span id="modal-kat" class="label-kartu">Kategori</span>
+          <h2 id="modal-judul">Judul</h2>
+          <dl class="modal-meta">
+            <div><dt id="lbl-1">Periode sejarah</dt><dd id="val-1"></dd></div>
+            <div><dt id="lbl-2">Akses dan jam kunjungan</dt><dd id="val-2"></dd></div>
+            <div><dt id="lbl-3">Keunikan arsitektur</dt><dd id="val-3"></dd></div>
+          </dl>
+          <p id="modal-desc"></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="kaki">
+    <div class="wadah kaki-grid">
+      <div>
+        <a href="index.html" class="merek" aria-label="Indera Sakti, ke beranda">
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true"><polygon points="16,2 30,16 16,30 2,16" stroke="#E5A93C" stroke-width="2.2"/><polygon points="16,8 24,16 16,24 8,16" stroke="#FFFFFF" stroke-width="1.5"/></svg>
+          <span>INDERA SAKTI</span>
+        </a>
+        <p>Portal informasi wisata sejarah, cagar budaya, dan kuliner tradisional Pulau Penyengat, disusun dari wawancara dan observasi lapangan.</p>
+      </div>
+      <nav aria-label="Halaman portal">
+        <h2>Halaman</h2>
+        <ul>
+          <li><a href="index.html">Beranda dan Gurindam Dua Belas</a></li>
+          <li><a href="destinasi.html">Situs dan kuliner</a></li>
+          <li><a href="sejarah.html">Sejarah dan sumber data</a></li>
+          <li><a href="panduan.html">Pompong dan kalkulator biaya</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Tautan rujukan resmi">
+        <h2>Rujukan resmi</h2>
+        <ul>
+          <li><a href="https://kepriprov.go.id" target="_blank" rel="noopener noreferrer" class="luar">Pemprov Kepulauan Riau<span class="sr-only"> (buka di tab baru)</span></a></li>
+          <li><a href="https://tanjungpinangkota.go.id" target="_blank" rel="noopener noreferrer" class="luar">Pemko Tanjungpinang<span class="sr-only"> (buka di tab baru)</span></a></li>
+          <li><a href="https://umrah.ac.id" target="_blank" rel="noopener noreferrer" class="luar">Universitas Maritim Raja Ali Haji<span class="sr-only"> (buka di tab baru)</span></a></li>
+          <li><a href="sejarah.html#sumber-informasi">Sumber dan pembaruan data</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wadah kaki-bawah">
+      <p>&copy; 2026 Indera Sakti. Proyek akademik PjBL Perancangan Web (INF11115), Teknik Informatika UMRAH.</p>
+      <p>Data diperbarui: Desember 2026</p>
+    </div>
+  </footer>
+</body>
+</html>
