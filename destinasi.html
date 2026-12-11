@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinasi dan Kuliner Pulau Penyengat | Penyengat Kite</title>
+  <meta name="description" content="Katalog 7 situs bersejarah dan 5 produk kuliner lokal Pulau Penyengat lengkap dengan pencarian instan, filter kategori, pilihan kemasan, harga wawancara, dan modal detail.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="icon" type="image/png" href="assets/images/logo-penyengat-kite.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="lewati" href="#konten">Lewati ke konten utama</a>
+
+  <header class="kepala">
+    <div class="wadah baris-nav">
+      <a href="index.html" class="merek" aria-label="Penyengat Kite, kembali ke beranda">
+        <img src="assets/images/logo-penyengat-kite.png" alt="" class="logo-merek" width="44" height="38">
+        <span>PENYENGAT KITE</span>
+      </a>
+      <button type="button" id="tombol-menu" class="tombol-menu" aria-expanded="false" aria-controls="menu-nav" aria-label="Buka menu navigasi">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div id="menu-nav" class="panel-nav">
+        <nav class="menu" aria-label="Navigasi utama">
+          <a href="index.html">Beranda</a>
+          <a href="destinasi.html" aria-current="page">Destinasi</a>
+          <a href="sejarah.html">Sejarah</a>
+          <a href="panduan.html">Panduan</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten">
+    <div class="kanvas-hero">
+      <img class="gambar-hero" src="assets/images/masjid-raya.jpeg" alt="" width="1024" height="576" fetchpriority="high">
+      <section class="banner">
+        <div class="wadah">
+          <h1 class="judul-halaman">7 Situs Bersejarah &amp; 5 Kuliner Lokal</h1>
+          <p>Setiap sudut menyimpan cerita, setiap rasa membawa kenangan. Temukan pesona cagar budaya dan cita rasa legendaris Pulau Penyengat pilihanmu di sini.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="seksi seksi-terang seksi-rapat" aria-labelledby="judul-katalog">
+      <div class="wadah">
+        <h2 id="judul-katalog" class="sr-only">Katalog Destinasi dan Kuliner Pulau Penyengat</h2>
+
+        <form id="form-cari" class="bilah-cari" role="search">
+          <label for="input-cari" class="sr-only">Cari destinasi atau kuliner berdasarkan nama atau kata kunci</label>
+          <input type="search" id="input-cari" name="cari" placeholder="Cari nama situs atau kuliner (misal: Masjid Raya, Air Dohot, Serundeng)..." autocomplete="off">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        </form>
+
+        <div class="filter" role="group" aria-label="Filter kategori katalog">
+          <button type="button" data-kategori="semua" aria-pressed="true">Semua</button>
+          <button type="button" data-kategori="religi" aria-pressed="false">Situs Religi &amp; Cagar Budaya</button>
+          <button type="button" data-kategori="bangunan" aria-pressed="false">Bangunan Bersejarah &amp; Adat</button>
+          <button type="button" data-kategori="makam" aria-pressed="false">Makam Tokoh</button>
+          <button type="button" data-kategori="kuliner" aria-pressed="false">Kuliner Lokal</button>
+        </div>
+        <p id="status-filter" class="status-filter" aria-live="polite">Menampilkan 12 dari 12 entri katalog (7 situs bersejarah dan 5 produk kuliner lokal).</p>
+
+        <div id="kosong-filter" class="kosong sembunyi" role="status">
+          <p id="pesan-kosong">Tidak ditemukan destinasi atau kuliner yang sesuai dengan pencarian Anda.</p>
+          <button type="button" id="reset-filter" class="tombol tombol-garis-gelap">Tampilkan Semua Entri</button>
+        </div>
+
+        <div class="grid-katalog">
+          <!-- 1. Masjid Raya Sultan Riau -->
+          <article class="kartu kartu-item" data-kategori="religi">
+            <div class="media-kartu">
+              <span class="no-kartu">SITUS 01</span>
+              <img src="assets/images/masjid-raya.jpeg" alt="Masjid Raya Sultan Riau di Pulau Penyengat" width="640" height="480" loading="lazy">
+            </div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Situs Religi &amp; Cagar Budaya</span>
+              <h3>Masjid Raya Sultan Riau</h3>
+              <p>Masjid bersejarah peninggalan Kesultanan Riau-Lingga yang menjadi pusat ibadah, syiar Islam, dan penanda utama kawasan cagar budaya Pulau Penyengat.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs"
+                data-judul="Masjid Raya Sultan Riau"
+                data-kat="Situs Religi &amp; Cagar Budaya"
+                data-i1="Masjid bersejarah peninggalan Kesultanan Riau-Lingga dengan warna khas kuning diraja dan hijau Melayu yang menjadi pusat kegiatan keagamaan serta ikon utama cagar budaya di Pulau Penyengat."
+                data-i2="Kawasan Pulau Penyengat, Kota Tanjungpinang, Provinsi Kepulauan Riau."
+                data-i3="Deskripsi merujuk pada informasi dari situs resmi terkait cagar budaya Pulau Penyengat."
+                data-img="assets/images/masjid-raya.jpeg"
+                data-desc="Pengunjung diimbau mengenakan pakaian sopan, melepas alas kaki di batas suci, dan menjaga ketenangan ibadah selama berada di lingkungan masjid.">Lihat Detail<span class="sr-only">: Masjid Raya Sultan Riau</span></button>
+            </div>
+          </article>
+
+          <!-- 2. Gedung Tabib Kerajaan -->
+          <article class="kartu kartu-item" data-kategori="bangunan">
+            <div class="media-kartu">
+              <span class="no-kartu">SITUS 02</span>
+              <img src="assets/images/gedung-tabib.jpeg" alt="Gedung Tabib Kerajaan di Pulau Penyengat" width="640" height="480" loading="lazy">
+            </div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Bangunan Bersejarah &amp; Adat</span>
+              <h3>Gedung Tabib Kerajaan</h3>
+              <p>Situs bangunan cagar budaya peninggalan masa Kesultanan Riau-Lingga yang merekam jejak pengobatan dan peran tabib istana di Pulau Penyengat.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs"
+                data-judul="Gedung Tabib Kerajaan"
+                data-kat="Bangunan Bersejarah &amp; Adat"
+                data-i1="Struktur bangunan bata bersejarah peninggalan Kesultanan Riau-Lingga yang dahulu berkaitan dengan aktivitas pengobatan dan layanan tabib kerajaan."
+                data-i2="Kawasan Pulau Penyengat, Kota Tanjungpinang, Provinsi Kepulauan Riau."
+                data-i3="Deskripsi merujuk pada informasi dari situs resmi terkait cagar budaya Pulau Penyengat."
+                data-img="assets/images/gedung-tabib.jpeg"
+                data-desc="Sebagai bangunan cagar budaya yang dilindungi, pengunjung diharapkan mematuhi rambu pelestarian di sekitar struktur bangunan.">Lihat Detail<span class="sr-only">: Gedung Tabib Kerajaan</span></button>
+            </div>
+          </article>
+
+          <!-- 3. Gedung Tengku Bilik -->
+          <article class="kartu kartu-item" data-kategori="bangunan">
+            <div class="media-kartu">
+              <span class="no-kartu">SITUS 03</span>
+              <img src="assets/images/tengku-bilik.jpeg" alt="Gedung Tengku Bilik di Pulau Penyengat" width="640" height="480" loading="lazy">
+            </div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Bangunan Bersejarah &amp; Adat</span>
+              <h3>Gedung Tengku Bilik</h3>
+              <p>Bangunan peninggalan bangsawan Kesultanan Riau-Lingga yang menampilkan karakter arsitektur bersejarah di kawasan Pulau Penyengat.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs"
+                data-judul="Gedung Tengku Bilik"
+                data-kat="Bangunan Bersejarah &amp; Adat"
+                data-i1="Bangunan kediaman bangsawan peninggalan masa Kesultanan Riau-Lingga yang menjadi bagian dari gugusan cagar budaya arsitektur di Pulau Penyengat."
+                data-i2="Kawasan Pulau Penyengat, Kota Tanjungpinang, Provinsi Kepulauan Riau."
+                data-i3="Deskripsi merujuk pada informasi dari situs resmi terkait cagar budaya Pulau Penyengat."
+                data-img="assets/images/tengku-bilik.jpeg"
+                data-desc="Situs ini memperlihatkan tata ruang bangunan bangsawan Melayu pada masa Kesultanan Riau-Lingga.">Lihat Detail<span class="sr-only">: Gedung Tengku Bilik</span></button>
+            </div>
+          </article>
+
+          <!-- 4. Balai Adat Melayu -->
+          <article class="kartu kartu-item" data-kategori="bangunan">
+            <div class="media-kartu">
+              <span class="no-kartu">SITUS 04</span>
+              <img src="assets/images/balai-adat.jpeg" alt="Balai Adat Melayu di Pulau Penyengat" width="640" height="480" loading="lazy">
+            </div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Bangunan Bersejarah &amp; Adat</span>
+              <h3>Balai Adat Melayu</h3>
+              <p>Bangunan rumah panggung arsitektur tradisional Melayu yang merepresentasikan ruang musyawarah, upacara, dan adat istiadat Melayu di Pulau Penyengat.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs"
+                data-judul="Balai Adat Melayu"
+                data-kat="Bangunan Bersejarah &amp; Adat"
+                data-i1="Bangunan rumah panggung khas Melayu dengan ornamen tradisional yang berfungsi sebagai ruang penyelenggaraan kegiatan adat, musyawarah, dan penyambutan tamu."
+                data-i2="Kawasan Pulau Penyengat, Kota Tanjungpinang, Provinsi Kepulauan Riau."
+                data-i3="Deskripsi merujuk pada informasi dari situs resmi terkait cagar budaya Pulau Penyengat."
+                data-img="assets/images/balai-adat.jpeg"
+                data-desc="Pengunjung dapat mengamati bentuk arsitektur panggung Melayu serta tata ruang adat di kawasan ini.">Lihat Detail<span class="sr-only">: Balai Adat Melayu</span></button>
+            </div>
+          </article>
+
+          <!-- 5. Makam Raja Haji Fisabilillah -->
+          <article class="kartu kartu-item" data-kategori="makam">
+            <div class="media-kartu">
+              <span class="no-kartu">SITUS 05</span>
+              <img src="assets/images/makam-raja-haji.jpeg" alt="Kompleks Makam Raja Haji Fisabilillah" width="640" height="480" loading="lazy">
+            </div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Makam Tokoh</span>
+              <h3>Makam Raja Haji Fisabilillah</h3>
+              <p>Kompleks makam tokoh pejuang dan Pahlawan Nasional dari Kesultanan Riau-Lingga yang menjadi salah satu tujuan utama ziarah sejarah di Pulau Penyengat.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs"
+                data-judul="Makam Raja Haji Fisabilillah"
+                data-kat="Makam Tokoh"
+                data-i1="Kompleks peristirahatan Raja Haji Fisabilillah, tokoh penting dalam sejarah perjuangan maritim Melayu dan Pahlawan Nasional Republik Indonesia."
+                data-i2="Kawasan Pulau Penyengat, Kota Tanjungpinang, Provinsi Kepulauan Riau."
+                data-i3="Deskripsi merujuk pada informasi dari situs resmi terkait cagar budaya Pulau Penyengat."
+                data-img="assets/images/makam-raja-haji.jpeg"
+                data-desc="Peziarah dan wisatawan diharapkan menjaga ketertiban, berpakaian sopan, dan menghormati etika ziarah di area kompleks makam.">Lihat Detail<span class="sr-only">: Makam Raja Haji Fisabilillah</span></button>
+            </div>
+          </article>
+
+          <!-- 6. Makam Raja Ali Haji -->
+          <article class="kartu kartu-item" data-kategori="makam">
+            <div class="media-kartu">
+              <span class="no-kartu">SITUS 06</span>
+              <img src="assets/images/makam-raja-ali-haji.jpeg" alt="Kompleks Makam Raja Ali Haji" width="640" height="480" loading="lazy">
+            </div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Makam Tokoh</span>
+              <h3>Makam Raja Ali Haji</h3>
+              <p>Peristirahatan ulama, sejarawan, dan pujangga Melayu penggubah karya sastra Gurindam Dua Belas sekaligus Pahlawan Nasional.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs"
+                data-judul="Makam Raja Ali Haji"
+                data-kat="Makam Tokoh"
+                data-i1="Peristirahatan Raja Ali Haji, tokoh intelektual dan sastrawan besar Kesultanan Riau-Lingga yang melahirkan karya sastra Gurindam Dua Belas serta pembakuan tata bahasa Melayu."
+                data-i2="Berada di lingkungan Kompleks Makam Engku Putri, Pulau Penyengat, Kota Tanjungpinang."
+                data-i3="Deskripsi merujuk pada informasi dari situs resmi terkait cagar budaya Pulau Penyengat."
+                data-img="assets/images/makam-raja-ali-haji.jpeg"
+                data-desc="Jejak pemikiran Raja Ali Haji juga dapat ditelusuri melalui fitur interaktif Gurindam Dua Belas pada halaman Beranda.">Lihat Detail<span class="sr-only">: Makam Raja Ali Haji</span></button>
+            </div>
+          </article>
+
+          <!-- 7. Makam Engku Putri -->
+          <article class="kartu kartu-item" data-kategori="makam">
+            <div class="media-kartu">
+              <span class="no-kartu">SITUS 07</span>
+              <img src="assets/images/makam-tengku-putri.jpeg" alt="Kompleks Makam Engku Putri" width="640" height="480" loading="lazy">
+            </div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Makam Tokoh</span>
+              <h3>Makam Engku Putri</h3>
+              <p>Kompleks pemakaman bangsawan kerajaan tempat peristirahatan Engku Putri Raja Hamidah, permaisuri utama Sultan Mahmud Syah III dari Kesultanan Johor-Riau-Lingga sekaligus penjaga regalia kerajaan yang menerima Pulau Penyengat sebagai mas kawin pada 1803. Kawasan ziarah dan wisata sejarah ini juga memuat makam tokoh besar seperti Raja Ali Haji serta dapat diakses dari Tanjungpinang menggunakan kapal pompong.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="situs"
+                data-judul="Makam Engku Putri"
+                data-kat="Makam Tokoh"
+                data-i1="Kompleks makam kerajaan tempat dimakamkannya Engku Putri Raja Hamidah beserta sejumlah tokoh bangsawan penting Kesultanan Riau-Lingga."
+                data-i2="Kawasan Pulau Penyengat, Kota Tanjungpinang, Provinsi Kepulauan Riau."
+                data-i3="Deskripsi merujuk pada informasi dari situs resmi terkait cagar budaya Pulau Penyengat."
+                data-img="assets/images/makam-tengku-putri.jpeg"
+                data-desc="Kawasan ini merupakan salah satu situs cagar budaya utama yang merekam silsilah dan sejarah Kesultanan Riau-Lingga.">Lihat Detail<span class="sr-only">: Makam Engku Putri</span></button>
+            </div>
+          </article>
+
+          <!-- 8. Kuliner 1: Air Dohot -->
+          <article class="kartu kartu-item" data-kategori="kuliner">
+            <div class="media-kartu">
+              <span class="no-kartu kuliner-badge">KULINER 01</span>
+              <img src="assets/images/air-dohot.jpeg" alt="Kedai minuman tradisional Air Dohot di Pulau Penyengat" width="640" height="480" loading="lazy">
+            </div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Kuliner Lokal</span>
+              <h3>Air Dohot</h3>
+              <p>Minuman racikan buah-buahan kering khas Pulau Penyengat yang mulai dikomersialkan sejak 2019, berawal dari sistem titip jual hingga memiliki kedai fisik. Tidak memiliki varian rasa.</p>
+              <ul class="daftar-kemasan" aria-label="Pilihan kemasan dan harga Air Dohot">
+                <li><strong>Kemasan Kecil:</strong> Rp15.000</li>
+                <li><strong>Kemasan Besar:</strong> Rp25.000</li>
+              </ul>
+              <p class="catatan-data">Data harga &amp; kemasan berdasarkan wawancara lapangan (perlu konfirmasi langsung kepada penjual untuk ketersediaan dan harga terkini).</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="kuliner"
+                data-judul="Air Dohot"
+                data-kat="Kuliner Lokal"
+                data-i1="Minuman racikan buah-buahan kering khas Pulau Penyengat yang mulai dikomersialkan sejak 2019, berkembang dari sistem titip jual hingga memiliki kedai fisik di Pulau Penyengat."
+                data-i2="Kedai fisik di Pulau Penyengat. Produk ini tidak memiliki varian rasa dan tersedia dalam dua ukuran: Kemasan Kecil (Rp15.000) serta Kemasan Besar (Rp25.000)."
+                data-i3="Wawancara lapangan kelompok terhadap pelaku usaha lokal di Pulau Penyengat."
+                data-img="assets/images/air-dohot.jpeg"
+                data-desc="Data harga dan kemasan merujuk pada wawancara lapangan kelompok; calon pembeli disarankan mengonfirmasi langsung kepada penjual untuk ketersediaan dan harga terkini.">Lihat Detail<span class="sr-only">: Air Dohot</span></button>
+            </div>
+          </article>
+
+          <!-- 9. Kuliner 2: Deram-deram (Kedai Mak Tina) -->
+          <article class="kartu kartu-item" data-kategori="kuliner">
+            <div class="media-kartu">
+              <span class="no-kartu kuliner-badge">KULINER 02</span>
+              <img src="assets/images/kue-deram-deram.jpeg" alt="Stan oleh-oleh kue tradisional Deram-deram di area pelabuhan Pulau Penyengat" width="640" height="480" loading="lazy">
+            </div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Kuliner Lokal</span>
+              <h3>Deram-deram (Kedai Mak Tina)</h3>
+              <p>Kue tradisional khas Pulau Penyengat dari usaha yang telah berjalan hampir 10 tahun. Penjualan meningkat pada akhir pekan dan populer sebagai buah tangan wisatawan.</p>
+              <ul class="daftar-kemasan" aria-label="Pilihan kemasan dan harga Deram-deram">
+                <li><strong>Kemasan Kecil (isi 14 buah):</strong> Rp7.000</li>
+                <li><strong>Kemasan Besar (isi 21 buah):</strong> Rp15.000</li>
+                <li><strong>Lokasi:</strong> Kedai Mak Tina (area pelabuhan)</li>
+              </ul>
+              <p class="catatan-data">Data harga &amp; kemasan berdasarkan wawancara lapangan (perlu konfirmasi langsung kepada penjual untuk ketersediaan dan harga terkini).</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="kuliner"
+                data-judul="Deram-deram (Kedai Mak Tina)"
+                data-kat="Kuliner Lokal"
+                data-i1="Kue tradisional khas Pulau Penyengat yang usahanya telah berjalan hampir 10 tahun, mengalami peningkatan penjualan pada akhir pekan, dan populer dipilih sebagai oleh-oleh."
+                data-i2="Kedai Mak Tina (area pelabuhan Pulau Penyengat). Pilihan kemasan: Kecil Rp7.000 (isi 14 buah) dan Besar Rp15.000 (isi 21 buah)."
+                data-i3="Wawancara lapangan kelompok terhadap pelaku usaha kuliner di Pulau Penyengat."
+                data-img="assets/images/kue-deram-deram.jpeg"
+                data-desc="Data harga dan kemasan merujuk pada wawancara lapangan kelompok; calon pembeli disarankan mengonfirmasi langsung kepada penjual untuk ketersediaan dan harga terkini.">Lihat Detail<span class="sr-only">: Deram-deram (Kedai Mak Tina)</span></button>
+            </div>
+          </article>
+
+          <!-- 10. Kuliner 3: Serundeng Ikan-->
+          <article class="kartu kartu-item" data-kategori="kuliner">
+            <div class="media-kartu">
+              <span class="no-kartu kuliner-badge">KULINER 03</span>
+              <img src="assets/images/serundeng-ikan.jpeg" alt="Etalase produk olahan kuliner dan oleh-oleh khas Pulau Penyengat" width="640" height="480" loading="lazy">
+            </div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Kuliner Lokal</span>
+              <h3>Serundeng Ikan</h3>
+              <p>Produk olahan rumahan khas Pulau Penyengat yang tersedia dalam ukuran standar maupun pemesanan khusus sesuai berat yang diinginkan pembeli.</p>
+              <ul class="daftar-kemasan" aria-label="Pilihan kemasan dan harga Serundeng Ikan">
+                <li><strong>Ukuran Standar 200 gram:</strong> Rp20.000 &ndash; Rp25.000</li>
+                <li><strong>Pesanan Custom (hingga 1 kg):</strong> Rp160.000 / kg</li>
+              </ul>
+              <p class="catatan-data">Data harga &amp; kemasan berdasarkan wawancara lapangan (perlu konfirmasi langsung kepada penjual untuk ketersediaan dan harga terkini).</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="kuliner"
+                data-judul="Serundeng Ikan"
+                data-kat="Kuliner Lokal"
+                data-i1="Produk olahan rumahan berbahan ikan khas Pulau Penyengat yang cocok dijadikan lauk pendamping maupun oleh-oleh tahan simpan."
+                data-i2="Usaha rumahan Pulau Penyengat. Ukuran standar 200 gram seharga Rp20.000 sampai Rp25.000, serta melayani pesanan custom berat sesuai permintaan hingga kemasan 1 kg seharga Rp160.000."
+                data-i3="Wawancara lapangan kelompok terhadap pelaku usaha olahan rumahan di Pulau Penyengat."
+                data-img="assets/images/serundeng-ikan.jpeg"
+                data-desc="Data harga dan kemasan merujuk pada wawancara lapangan kelompok; calon pembeli disarankan mengonfirmasi langsung kepada penjual untuk pemesanan custom, ketersediaan, dan harga terkini.">Lihat Detail<span class="sr-only">: Serundeng Ikan</span></button>
+            </div>
+          </article>
+
+          <!-- 11. Kuliner 4: Sambal Lumat -->
+          <article class="kartu kartu-item" data-kategori="kuliner">
+            <div class="media-kartu">
+              <span class="no-kartu kuliner-badge">KULINER 04</span>
+              <img src="assets/images/sambal-lumat.jpeg" alt="Tempat penjual kue tradisional dan olahan rumahan di Pulau Penyengat" width="640" height="480" loading="lazy">
+            </div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Kuliner Lokal</span>
+              <h3>Sambal Lumat</h3>
+              <p>Produk olahan rumahan khas Pulau Penyengat dengan variasi harga mengikuti penjual dan permintaan pembeli, umumnya dijajakan bersama aneka kue tradisional.</p>
+              <ul class="daftar-kemasan" aria-label="Pilihan kemasan dan harga Sambal Lumat">
+                <li><strong>Umum di Penjual Kue (isi 2 biji):</strong> Rp3.000</li>
+                <li><strong>Variasi Harga Penjual/Permintaan:</strong> Rp3.000 &amp; Rp5.000</li>
+              </ul>
+              <p class="catatan-data">Data harga &amp; kemasan berdasarkan wawancara lapangan (perlu konfirmasi langsung kepada penjual untuk ketersediaan dan harga terkini).</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="kuliner"
+                data-judul="Sambal Lumat"
+                data-kat="Kuliner Lokal"
+                data-i1="Produk olahan rumahan khas Pulau Penyengat dengan harga bervariasi yang menyesuaikan penjual serta permintaan pembeli."
+                data-i2="Umumnya dijajakan di tempat penjual kue tradisional di Pulau Penyengat seharga Rp3.000 (isi 2 biji), dengan rentang variasi harga Rp3.000 dan Rp5.000."
+                data-i3="Wawancara lapangan kelompok terhadap penjual kuliner lokal di Pulau Penyengat."
+                data-img="assets/images/sambal-lumat.jpeg"
+                data-desc="Data harga dan kemasan merujuk pada wawancara lapangan kelompok; calon pembeli disarankan mengonfirmasi langsung kepada penjual untuk ketersediaan dan harga terkini.">Lihat Detail<span class="sr-only">: Sambal Lumat</span></button>
+            </div>
+          </article>
+
+          <!-- 12. Kuliner 5: Otak-otak -->
+          <article class="kartu kartu-item" data-kategori="kuliner">
+            <div class="media-kartu">
+              <span class="no-kartu kuliner-badge">KULINER 05</span>
+              <img src="assets/images/otak-otak.jpeg" alt="Kuliner khas Otak-otak Pulau Penyengat" width="640" height="480" loading="lazy">
+            </div>
+            <div class="isi-kartu">
+              <span class="label-kartu">Kuliner Lokal</span>
+              <h3>Otak-otak</h3>
+              <p>Olahan ikan berbumbu khas pesisir Kepulauan Riau yang dibungkus daun kelapa dan dipanggang hingga harum, menjadi jajanan favorit wisatawan di Pulau Penyengat.</p>
+              <ul class="daftar-kemasan" aria-label="Informasi harga dan kemasan Otak-otak">
+                <li><strong>Pilihan Harga &amp; Kemasan:</strong> Konfirmasi langsung kepada penjual di lokasi</li>
+                <li><strong>Lokasi:</strong> Penjual kuliner lokal Pulau Penyengat</li>
+              </ul>
+              <p class="catatan-data">Data harga &amp; kemasan perlu konfirmasi langsung kepada penjual untuk ketersediaan dan harga terkini.</p>
+              <button type="button" class="tombol tombol-garis-gelap penuh tombol-detail"
+                data-tipe="kuliner"
+                data-judul="Otak-otak"
+                data-kat="Kuliner Lokal"
+                data-i1="Olahan daging ikan berbumbu khas Kepulauan Riau yang dibungkus daun kelapa dan dipanggang, populer dinikmati hangat maupun sebagai buah tangan."
+                data-i2="Penjual kuliner lokal Pulau Penyengat. Rincian harga satuan dan pilihan paket perlu dikonfirmasi langsung kepada penjual di lokasi."
+                data-i3="Dokumentasi lapangan kelompok terhadap kuliner khas pesisir Pulau Penyengat."
+                data-img="assets/images/otak-otak.jpeg"
+                data-desc="Calon pembeli disarankan mengonfirmasi langsung kepada penjual untuk pilihan isi, ketersediaan, dan harga terkini.">Lihat Detail<span class="sr-only">: Otak-otak</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div id="modal-detail" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-judul">
+      <div class="modal-kotak">
+        <button type="button" id="tutup-modal" class="tombol-tutup" aria-label="Tutup jendela detail">&times;</button>
+        <img id="modal-img" src="assets/images/masjid-raya.jpeg" alt="" width="600" height="338">
+        <div class="modal-isi">
+          <span id="modal-kat" class="label-kartu">Kategori</span>
+          <h2 id="modal-judul">Judul</h2>
+          <dl class="modal-meta">
+            <div><dt id="lbl-1">Deskripsi</dt><dd id="val-1"></dd></div>
+            <div><dt id="lbl-2">Lokasi &amp; Kemasan</dt><dd id="val-2"></dd></div>
+            <div><dt id="lbl-3">Keterangan Sumber Data</dt><dd id="val-3"></dd></div>
+          </dl>
+          <p id="modal-desc"></p>
+          <p id="modal-peringatan" class="catatan-data"></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="kaki">
+    <div class="wadah kaki-grid">
+      <div>
+        <a href="index.html" class="merek" aria-label="Penyengat Kite, kembali ke beranda">
+          <img src="assets/images/logo-penyengat-kite.png" alt="" class="logo-merek" width="40" height="34" loading="lazy">
+          <span>PENYENGAT KITE</span>
+        </a>
+        <p>Teman perjalanan digitalmu menelusuri warisan sejarah dan kuliner autentik Pulau Penyengat—disusun dari observasi lapangan, wawancara pelaku UMKM lokal, dan literatur budaya Melayu. Bukan layanan pemesanan tiket.</p>
+      </div>
+      <nav aria-label="Navigasi halaman">
+        <h2>Ruang Informasi</h2>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="destinasi.html">Destinasi &amp; Kuliner</a></li>
+          <li><a href="sejarah.html">Sejarah</a></li>
+          <li><a href="panduan.html">Panduan &amp; Estimasi</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Akses cepat fitur">
+        <h2>Akses Cepat</h2>
+        <ul>
+          <li><a href="destinasi.html?kategori=kuliner">Katalog 5 Kuliner Lokal</a></li>
+          <li><a href="sejarah.html#sumber-informasi">Klasifikasi Sumber Informasi</a></li>
+          <li><a href="panduan.html#kalkulator">Kalkulator Estimasi Biaya</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wadah kaki-bawah">
+      <p> &copy; 2026 Penyengat Kite | Penyengat, Tanjung Pinang, Kepulauan Riau | UMRAH</p>
+    </div>
+  </footer>
+</body>
+</html>
