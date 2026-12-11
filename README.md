@@ -1,78 +1,161 @@
-# Indera Sakti — Portal Wisata Sejarah & Kuliner Pulau Penyengat
+# PENYENGAT KITE — Portal Informasi Wisata Pulau Penyengat
 
-> *"Menelusuri Mahakarya Sejarah, Peradaban, & Cita Rasa Melayu di Pulau Penyengat"*
+> *Warisan Sejarah, Budaya, dan Religi Melayu Kesultanan Riau-Lingga*
 
-Website informasi dan panduan wisata sejarah, budaya, serta kuliner tradisional Pulau Penyengat, Kota Tanjungpinang, Kepulauan Riau. Proyek ini dikembangkan sebagai luaran **Project-Based Learning (PjBL)** pada mata kuliah **Perancangan Web (`INF11115`)**, Program Studi Teknik Informatika, Universitas Maritim Raja Ali Haji.
+PENYENGAT KITE merupakan website informasi awal yang mengintegrasikan informasi destinasi bersejarah, sejarah dan budaya Melayu, kuliner lokal, serta transportasi pompong di Pulau Penyengat, Kota Tanjungpinang, Provinsi Kepulauan Riau. Website ini dikembangkan sebagai proyek mata kuliah **Perancangan Web (INF11115)** pada Program Studi Teknik Informatika, Universitas Maritim Raja Ali Haji (UMRAH).
 
----
-
-## Tautan Proyek
-- **Live Preview (GitHub Pages):** `https://[username-github].github.io/indera-sakti/` *(perbarui setelah GitHub Pages diaktifkan)*
-- **Repositori GitHub:** `https://github.com/[username-github]/indera-sakti`
+Website ditujukan untuk membantu calon pengunjung memperoleh gambaran awal dan menyiapkan kunjungan melalui informasi yang disusun dari observasi dan wawancara lapangan, referensi ilmiah, serta sumber terkait yang dicantumkan pada halaman website.
 
 ---
 
-## Fitur Utama Website
-1. **Beranda (`index.html`):**
-   - *Hero banner* Masjid Raya Sultan Riau dengan navigasi *anchor* (`#sorotan`).
-   - Sorotan editorial situs bersejarah utama Pulau Penyengat dengan tata letak zigzag.
-   - Etalase jelajahi situs cagar budaya serta 4 kuliner khas Pulau Penyengat (*Kue Deram-Deram, Lakse Kuah Lemak, Otak-Otak Penyengat,* dan *Lempeng Sagu*).
-   - Widget interaktif penampil acak/berurutan bait **Gurindam Dua Belas** beserta maknanya.
-2. **Destinasi & Kuliner (`destinasi.html`):**
-   - Katalog terpadu berisi 6 situs cagar budaya dan 4 kuliner khas Melayu.
-   - Tombol penyaring (*filter*) kategori dinamis tanpa memuat ulang halaman (*Semua, Situs Religi, Makam Kerajaan, Pertahanan & Adat, Kuliner Khas*).
-   - Jendela *pop-up modal* untuk menampilkan rincian sejarah, arsitektur, bahan utama kuliner, jam kunjungan, dan kisaran harga.
-3. **Sejarah & Budaya (`sejarah.html`):**
-   - Lini masa kronologis Pulau Penyengat (1803–1890) serta tradisi jamuan kuliner Melayu.
-   - Panel samping (`<aside>`) berisi profil tokoh penting (*Engku Putri Raja Hamidah* & *Raja Ali Haji*) dan tautan eksternal resmi.
-4. **Panduan Wisata (`panduan.html`):**
-   - Daftar tahapan perjalanan (`<ol>`) dan tata tertib kawasan cagar budaya (`<ul>`).
-   - Tabel perbandingan jadwal dan tarif transportasi serta paket kuliner menggunakan `<thead>`, `<tbody>`, `<tfoot>`, `rowspan`, dan `colspan`.
-   - Sematan peta lokasi Pulau Penyengat, kalkulator estimasi biaya perjalanan *real-time*, serta formulir reservasi pemandu dengan validasi sisi klien (`.trim()` dan Regex email).
+## Fitur dan Halaman Website
+
+Website terdiri atas empat halaman utama yang saling terhubung melalui navigasi utama.
+
+### 1. Beranda (`index.html`)
+
+- Menampilkan hero banner dengan sorotan informasi utama Pulau Penyengat.
+- Menyediakan empat slide informasi yang dapat dipilih pengguna, meliputi warisan Kesultanan Riau-Lingga, tujuh situs bersejarah, produk kuliner lokal, dan operasional transportasi pompong.
+- Menampilkan pengenalan empat ruang informasi utama website.
+- Memuat bagian **Gurindam Dua Belas** yang memungkinkan pengguna memilih pasal serta menelusuri bait dan penjelasan maknanya melalui kontrol interaktif.
+- Menyediakan tautan akses cepat menuju halaman Destinasi, Sejarah, dan Panduan.
+
+### 2. Destinasi (`destinasi.html`)
+
+- Menampilkan katalog berisi **12 entri**, terdiri atas **7 situs bersejarah** dan **5 produk kuliner lokal**.
+- Menyediakan pencarian berdasarkan nama atau kata kunci.
+- Menyediakan filter kategori: Semua, Situs Religi & Cagar Budaya, Bangunan Bersejarah & Adat, Makam Tokoh, dan Kuliner Lokal.
+- Menampilkan jumlah entri yang sesuai dengan pencarian dan filter.
+- Menyediakan tombol untuk menampilkan kembali seluruh entri ketika hasil pencarian tidak ditemukan.
+- Menampilkan detail setiap entri melalui pop-up modal, termasuk gambar, kategori, informasi ringkas, dan keterangan yang tersedia.
+
+**Tujuh situs bersejarah:**
+1. Masjid Raya Sultan Riau
+2. Gedung Tabib Kerajaan
+3. Gedung Tengku Bilik
+4. Balai Adat Melayu
+5. Makam Raja Haji Fisabilillah
+6. Makam Raja Ali Haji
+7. Makam Engku Putri
+
+**Lima produk kuliner lokal:**
+1. Air Dohot
+2. Deram-deram (Kedai Mak Tina)
+3. Serundeng Ikan
+4. Sambal Lumat
+5. Otak-otak
+
+### 3. Sejarah (`sejarah.html`)
+
+- Menyajikan narasi mengenai kedudukan Pulau Penyengat dalam sejarah Kesultanan Riau-Lingga-Johor-Pahang.
+- Membahas nilai religi dan keberadaan situs cagar budaya.
+- Memuat informasi mengenai adat istiadat, pelestarian budaya, tokoh, dan warisan literasi Melayu, termasuk Gurindam Dua Belas.
+- Menampilkan bagian **Klasifikasi Sumber Informasi** yang membedakan dua kelompok rujukan:
+  - **Literatur Ilmiah**, sebagai landasan konseptual dan historis.
+  - **Wawancara & Observasi Lapangan**, sebagai dasar informasi praktis mengenai transportasi pompong, produk kuliner, dan objek destinasi.
+
+### 4. Panduan (`panduan.html`)
+
+- Menjelaskan mekanisme operasional penyeberangan pompong, termasuk sistem antrean penumpang umum dan informasi layanan khusus pelajar serta charter.
+- Menyediakan panduan memilih layanan penyeberangan.
+- Memuat persiapan dan etika kunjungan ke kawasan Pulau Penyengat.
+- Menampilkan tabel informasi operasional dan tarif pompong.
+- Menyediakan kalkulator simulasi estimasi biaya berdasarkan jenis layanan dan jumlah pengunjung.
+- Menyediakan formulir rencana kunjungan yang menghasilkan kartu ringkasan di halaman setelah data wajib divalidasi.
+
+**Catatan mengenai transportasi:** informasi penumpang umum pada website menjelaskan sistem antrean tanpa jadwal keberangkatan tetap, dengan kapasitas maksimal 15 penumpang per kapal dan estimasi waktu tunggu sekitar 30–60 menit. Tarif dan ketentuan layanan ditampilkan sebagai informasi berdasarkan dokumentasi observasi dan wawancara lapangan. Estimasi biaya pada kalkulator bukan penawaran harga resmi maupun bukti pembayaran.
 
 ---
 
-## Tech Stack
-Website ini dibangun murni di sisi klien (*client-side*) tanpa menggunakan *framework* eksternal maupun basis data:
-- **HTML5 Semantik:** `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<footer>`, `<table>`, `<form>`, serta atribut `data-*`.
-- **External CSS3 (`css/style.css`):** CSS Variables (`:root`), *CSS Box Model* (`box-sizing: border-box`), *Flexbox*, *CSS Grid*, penerapan prinsip desain **CRAP** (*Contrast, Repetition, Alignment, Proximity*), dan *Media Queries* untuk 3 *breakpoint* (`<= 600px`, `601px–992px`, `>= 993px`).
-- **External Vanilla JavaScript (`js/script.js`):** Manipulasi DOM, penanganan *event* (`click`, `change`, `input`, `submit`), struktur data *Array of Objects*, kalkulator otomatis, serta validasi formulir berbasis Regex.
+## Teknologi yang Digunakan
+
+Website dikembangkan sebagai aplikasi **front-end statis** tanpa framework JavaScript, backend, maupun basis data.
+
+- **HTML5:** menyusun struktur halaman dengan elemen semantik, navigasi, katalog, tabel, formulir, dan komponen modal.
+- **CSS3 (`css/style.css`):** mengatur variabel warna, tipografi, komponen antarmuka, tata letak, Flexbox, Grid, dan tampilan visual website.
+- **CSS responsif (`css/responsive.css`):** mengatur penyesuaian tampilan untuk tablet dan perangkat dengan lebar layar lebih kecil.
+- **JavaScript murni / Vanilla JavaScript (`js/script.js`):** menangani menu navigasi, hero interaktif, komponen Gurindam Dua Belas, pencarian dan filter katalog, modal detail, kalkulator estimasi biaya, serta validasi dan pembuatan ringkasan formulir.
+- **Google Fonts:** menggunakan Playfair Display dan Plus Jakarta Sans untuk tipografi.
+- **Aset lokal:** foto destinasi, kuliner, transportasi, dan logo disimpan di direktori `assets/images/`.
+
+### Interaksi JavaScript
+
+Logika interaktif pada website meliputi:
+
+1. Menu navigasi untuk perangkat mobile, termasuk penutupan menu melalui tombol `Escape`.
+2. Pergantian slide hero pada halaman Beranda.
+3. Pemilihan pasal, navigasi bait, dan tampilan makna Gurindam Dua Belas.
+4. Pencarian real-time dan filter lima kategori pada halaman Destinasi.
+5. Pop-up modal untuk melihat detail situs bersejarah dan kuliner.
+6. Kalkulator estimasi biaya penyeberangan.
+7. Validasi formulir rencana kunjungan dan pembuatan kartu ringkasan berdasarkan data yang dimasukkan.
 
 ---
 
 ## Struktur Direktori
+
 ```text
-indera-sakti/
-├── index.html          # Halaman 1: Beranda (Hero, Sorotan Sejarah, Kuliner & Gurindam)
-├── destinasi.html      # Halaman 2: Direktori 6 Situs Sejarah & 4 Kuliner + Filter & Modal
-├── sejarah.html        # Halaman 3: Lini Masa Sejarah (1803–1890), Budaya & Aside Tokoh
-├── panduan.html        # Halaman 4: Tahapan, Etika, Tabel Tarif, Peta, Kalkulator & Form
-├── README.md           # Dokumentasi proyek, arsitektur berkas, dan panduan instalasi
+Penyengat-Kite.Kel-5/
+├── index.html                 # Beranda dan sorotan informasi utama
+├── destinasi.html             # Katalog 7 situs bersejarah dan 5 kuliner
+├── sejarah.html               # Sejarah, budaya Melayu, dan sumber informasi
+├── panduan.html               # Panduan pompong, tarif, kalkulator, dan formulir
+├── DESIGN.md                  # Dokumentasi desain antarmuka
+├── PRD.md                     # Product Requirements Document
 ├── css/
-│   └── style.css       # Lembar gaya eksternal terpusat (CRAP, Flexbox, Grid & RWD)
+│   ├── style.css              # Gaya utama dan komponen antarmuka
+│   └── responsive.css         # Penyesuaian tampilan responsif
 ├── js/
-│   └── script.js       # Skrip logika interaktif sisi klien & validasi formulir
+│   └── script.js              # Seluruh fungsi interaktif website
 └── assets/
-    └── images/         # Aset visual foto situs sejarah & kuliner Pulau Penyengat
+    └── images/                # Logo dan gambar destinasi, kuliner, serta pompong
 ```
 
 ---
 
-## Cara Menjalankan Proyek
-1. **Unduh atau Clone Repositori:**
-   ```bash
-   git clone https://github.com/[username-github]/indera-sakti.git
-   ```
-2. **Buka di Browser atau Code Editor:**
-   - Buka folder `indera-sakti/` di **Visual Studio Code**, klik kanan pada `index.html`, lalu pilih **Open with Live Server**.
-   - Atau buka berkas `index.html` secara langsung menggunakan peramban modern (Google Chrome, Microsoft Edge, atau Mozilla Firefox).
-3. **Pengujian Responsivitas:**
-   - Tekan `F12` atau `Ctrl + Shift + M` di peramban untuk menguji tampilan pada resolusi ponsel (`375px`), tablet (`768px`), dan desktop (`1280px`).
+## Cara Menjalankan Website
+
+Website dapat dijalankan secara lokal karena seluruh halaman dibuat menggunakan HTML, CSS, dan JavaScript sisi klien.
+
+1. **Ekstrak berkas proyek** `Penyengat-Kite.Kel-5.zip`.
+2. **Buka folder proyek** `Penyengat-Kite.Kel-5` menggunakan Visual Studio Code atau editor kode lainnya.
+3. **Jalankan website** dengan salah satu cara berikut:
+   - Gunakan ekstensi **Live Server** di Visual Studio Code, kemudian klik kanan `index.html` dan pilih **Open with Live Server**.
+   - Buka berkas `index.html` secara langsung menggunakan browser modern.
+4. Gunakan menu navigasi untuk membuka halaman Destinasi, Sejarah, dan Panduan.
+
+Koneksi internet diperlukan untuk memuat Google Fonts. File gambar, CSS, dan JavaScript utama tersedia di dalam folder proyek.
+
+---
+
+## Pengujian
+
+Pengujian antarmuka dapat dilakukan pada browser desktop maupun perangkat dengan ukuran layar berbeda. Periksa hal-hal berikut:
+
+- Navigasi ant halaman dan menu pada tampilan mobile.
+- Pergantian slide hero dan interaksi Gurindam Dua Belas.
+- Pencarian, filter kategori, dan modal detail pada halaman Destinasi.
+- Perhitungan biaya untuk setiap pilihan layanan pompong.
+- Validasi kolom wajib dan tampilan kartu ringkasan formulir rencana kunjungan.
+- Keterbacaan teks, gambar, dan tata letak pada ukuran layar desktop, tablet, dan ponsel.
+
+---
+
+## Batasan Implementasi
+
+- Website merupakan media informasi awal berbasis front-end dan tidak menggunakan backend atau basis data.
+- Pencarian, filter, modal, kalkulator, dan formulir dijalankan di browser pengguna.
+- Formulir rencana kunjungan hanya menghasilkan ringkasan pada halaman; tidak mengirimkan reservasi ke pengelola atau menyimpan data ke server.
+- Kalkulator menampilkan simulasi estimasi biaya berdasarkan pilihan layanan dan jumlah pengunjung, bukan transaksi atau konfirmasi tarif.
+- Informasi operasional, harga, dan ketersediaan layanan dapat berubah sehingga pengguna perlu melakukan konfirmasi langsung kepada penyedia layanan terkait.
 
 ---
 
 ## Informasi Akademik
-- **Mata Kuliah:** Perancangan Web (`INF11115`) — Semester III (2026)
-- **Program Studi:** Teknik Informatika — Fakultas Teknik dan Teknologi Kemaritiman
+
+- **Proyek:** PENYENGAT KITE — Portal Informasi Wisata Pulau Penyengat
+- **Mata Kuliah:** Perancangan Web (`INF11115`)
+- **Program Studi:** Teknik Informatika
+- **Fakultas:** Fakultas Teknik dan Teknologi Kemaritiman
 - **Institusi:** Universitas Maritim Raja Ali Haji (UMRAH)
-- **Dosen Pengampu:** Berta Erwin SLAM, S.T., M.Kom. & Rifaldi Herikson, M.Kom.
+- **Dosen Pengampu:** Berta Erwin SLAM, S.T., M.Kom. dan Rifaldi Herikson, M.Kom.
